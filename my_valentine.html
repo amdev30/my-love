@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Important Question ❤️</title>
+
+<style>
+body{
+    text-align:center;
+    font-family: Arial;
+    background-color:#ffe6f0;
+    margin-top:100px;
+}
+
+h1{
+    color:#ff3366;
+}
+
+button{
+    padding:15px 25px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background-color:#ff3366;
+    color:white;
+}
+
+#no{
+    background-color:grey;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will you be my Valentine? ❤️</h1>
+
+<button id="yes" onclick="accepted()">Hanji 😍</button>
+<button id="no" onmouseover="moveButton()">No 😅</button>
+
+<script>
+
+function accepted(){
+    document.body.innerHTML =
+    "<h1>Yayyyyy 😍❤️ You are my Valentine now!</h1>";
+}
+
+function moveButton(){
+    var x = Math.random()*300;
+    var y = Math.random()*300;
+
+    var btn = document.getElementById("no");
+    btn.style.position = "absolute";
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+
+</script>
+
+</body>
+</html>
